@@ -16,15 +16,15 @@ NDKC | http://ndkc.navercorp.com/html/kit-home.html
 ## 컴포넌트별 참고 페이지
 
 ### NDKS
-구분 | kit 페이지 | 기타 샘플페이지
+구분 | kit 페이지 | 참고페이지
 -- | -- | --
 modal / popup / toast | http://ndks.navercorp.com/html/kit-components-modal&popup.html | http://ndks.navercorp.com/html/saas_modal.html
 input | http://ndks.navercorp.com/html/kit-components-input.html | http://ndks.navercorp.com/html/saas_form.html <br>http://ndks.navercorp.com/html/saas_m_form.html
 dropdown | http://ndks.navercorp.com/html/kit-components-dropdown.html | http://ndks.navercorp.com/html/saas_form.html <br>http://ndks.navercorp.com/html/saas_m_form.html
-검색영역 (search) | http://ndks.navercorp.com/html/kit-templates-search.html | http://ndks.navercorp.com/html/saas_search_area.html
+search (검색영역) | http://ndks.navercorp.com/html/kit-templates-search.html | http://ndks.navercorp.com/html/saas_search_area.html
 menu | http://ndks.navercorp.com/html/kit-components-menu.html <br> http://ndks.navercorp.com/html/kit-components-menu-tree.html (트리구조)| http://ndks.navercorp.com/html/saas_menu.html
 table | http://ndks.navercorp.com/html/kit-components-datatable.html <br> http://ndks.navercorp.com/html/kit-templates-datatable.html | http://ndks.navercorp.com/html/saas_table.html <br> http://ndks.navercorp.com/html/saas_table2.html <br> http://ndks.navercorp.com/html/saas_table_tree.html (트리구조)
-달력 | http://ndks.navercorp.com/html/kit-components-calendar.html | http://ndks.navercorp.com/html/saas_m_pullcalendar.html <br> http://ndks.navercorp.com/html/saas_calendar_response_test.html
+calender | http://ndks.navercorp.com/html/kit-components-calendar.html | http://ndks.navercorp.com/html/saas_m_pullcalendar.html <br> http://ndks.navercorp.com/html/saas_calendar_response_test.html
 input + 달력 | http://ndks.navercorp.com/html/kit-components-input.html?Module-1 | http://ndks.navercorp.com/html/saas_search_area.html
 리스트 | http://ndks.navercorp.com/html/kit-components-list.html | http://ndks.navercorp.com/html/saas_list.html <br> http://ndks.navercorp.com/html/m-wp-list.html
 accordion | http://ndks.navercorp.com/html/kit-components-accordion.html | http://ndks.navercorp.com/html/saas_accordion.html
