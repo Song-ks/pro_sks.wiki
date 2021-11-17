@@ -44,5 +44,5 @@ Ndex | http://ndks.navercorp.com/html/kit-templates-ndex.html
 nDNS | http://ndks.navercorp.com/html/kit-templates-ndns.html
 
 ## 참고 사항
-- 네이밍 규칙 준수하여 파일 생성 (참고 URL : https://oss.navercorp.com/cloud-design/ncp-ui-kit-saas-markup/blob/master/README.md)
-- form layout 적용시 기본적인 구조 준수 (참고 URL : http://ndks.navercorp.com/html/kit-components-layout-form.html)
+- 네이밍 규칙 준수하여 파일 생성 <br> (참고 URL : https://oss.navercorp.com/cloud-design/ncp-ui-kit-saas-markup/blob/master/README.md)
+- form layout 적용시 기본적인 구조 준수 <br> (참고 URL : http://ndks.navercorp.com/html/kit-components-layout-form.html)
