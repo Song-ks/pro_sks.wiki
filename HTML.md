@@ -1,6 +1,7 @@
-**HTML 가이드 작성 목적**
-- kit 업무는 컴포넌트 기준으로 작업이 이루어지며, 동일한 컴포넌트는 동일한 구조와 동일한 클래스로 구현되어야 함에 따라 기존 샘플페이지 확인이 필수적임
-- 샘플페이지 찾지 못해 발생할 수 있는 중복코드, 구조 이상 등 마크업 이슈 최소화하고, 효율적인 작업시간 운용 위해 유형별 HTML 분류 필요
+**개요**
+- 부트스트랩 기반의 12 그리드 시스템을 기본으로 한 다양한 마크업 산출물 존재
+- 컴포넌트 기준으로 작업이 이루어지며, 동일한 컴포넌트는 동일한 구조와 동일한 클래스로 구현되어야 함
+- 중복코드, 구조오류 등 마크업 이슈 발생하지 않도록 작업시 샘플페이지 확인 필수
  
 ## kit 페이지
 - kit 페이지에서 사용되는 기본적인 레이아웃, 컴포넌트, 모듈 등 다양한 정보 제공
@@ -41,3 +42,7 @@ fastID | http://ndks.navercorp.com/html/kit-templates-fastid.html
 MCC | http://ndks.navercorp.com/html/kit-templates-mcc.html
 Ndex | http://ndks.navercorp.com/html/kit-templates-ndex.html
 nDNS | http://ndks.navercorp.com/html/kit-templates-ndns.html
+
+## 참고 사항
+- 네이밍 규칙 준수하여 파일 생성 (참고 URL : https://oss.navercorp.com/cloud-design/ncp-ui-kit-saas-markup/blob/master/README.md)
+- form layout 적용시 기본적인 구조 준수 (참고 URL : http://ndks.navercorp.com/html/kit-components-layout-form.html)
