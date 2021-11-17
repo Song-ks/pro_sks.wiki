@@ -23,7 +23,7 @@ NDKS (mobile) | http://ndks.navercorp.com/html/saas_index_mobile.html
 NDKC | http://ndkc.navercorp.com/html/overview.html
 
 ## 서비스별 인덱스 페이지
-- kit에서 제공하는 다양한 서비스 페이지에 대한 마크업 산출물 확인 가능
+- kit에서 제공하는 서비스 페이지에 대한 다양한 마크업 산출물 확인 가능
 
 서비스명 | 인덱스 페이지
 -- | --
